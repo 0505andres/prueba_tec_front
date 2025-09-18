@@ -27,45 +27,7 @@ export const dataService = {
     }
   },
 
-  // Obtener dato por ID
-  async getDataById(id) {
-    try {
-      const response = await api.get(`/books/${id}`);
-      return response.data;
-    } catch (error) {
-      throw new Error('Error al obtener el dato');
-    }
-  },
-
-  // Crear nuevo dato
-  async createData(data) {
-    try {
-      const response = await api.post('/books', data);
-      return response.data;
-    } catch (error) {
-      throw new Error('Error al crear el dato');
-    }
-  },
-
-  // Actualizar dato
-  async updateData(id, data) {
-    try {
-      const response = await api.put(`/books/${id}`, data);
-      return response.data;
-    } catch (error) {
-      throw new Error('Error al actualizar el dato');
-    }
-  },
-
-  // Eliminar dato
-  async deleteData(id) {
-    try {
-      const response = await api.delete(`/books/${id}`);
-      return response.data;
-    } catch (error) {
-      throw new Error('Error al eliminar el dato');
-    }
-  }
+  
 };
 
 export default api;

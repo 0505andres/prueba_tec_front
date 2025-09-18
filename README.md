@@ -1,29 +1,46 @@
-# prueba_tec_front
+# PRUEBA TECNICA FRONT END VUE
 
-This template should help get you started developing with Vue 3 in Vite.
+# REQUISITOS.
+NODE JS, NPM
 
-## Recommended IDE Setup
+## INSTALACION
+1- Clonar el repositorio.
+2- Abrir la terminal y situarse en el directorio del repositorio
+3- Ejecutar npm install
+4- Modificar el archivo api.js la linea 5 el valor baseURL: 'URL_O_IP_API_BACKEND/api', importante dejar al final el /api para que el proyecto logre encontrar el endpoint.
+5- Ejecutar el comando npm run dev
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Respuestas esperadas
+Si todo esta correcto y respectivamente configurado en el backend la información sera servida desde el enpoint mediante un json con la siguiente estructura. 
 
-## Customize configuration
+GET /books 
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+[
+  {
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "published_year": 1999,
+    "average_rating": "4.0000"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "published_year": 2008,
+    "average_rating": "3.3333"
+  },
+  {
+    "title": "El Arte de Programar",
+    "author": "Donald Knuth",
+    "published_year": 1968,
+    "average_rating": "3.2500"
+  }
+]
 
-## Project Setup
+POST /reviews
+{
+  "success": true,
+  "message": "Reseña almacenada con exito bajo el id 10 y con fecha 2025-09-18 00:00:00"
+}
 
-```sh
-npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+si no esta bien configurado el sistema mostrara el mensaje de error de conexión para su validación.
